@@ -36,22 +36,7 @@ Available since Kan-Linux v0.2.8
 N/A
 
 ## What this stack adds
-- Customized for [Kan-Linux](https://github.com/kan-linux)
-
-## Contributing
-- Contributors can open PRs
-- Collaborators will be invited based on contributions
-- Maintainers can push branches and merge PRs into `master`
-- Any help with managing issues, PRs and projects is very appreciated!
-- Read the [CONTRIBUTING.md](https://github.com/kan-linux/kan/blob/master/CONTRIBUTING.md) for more information
-
-## Language Policy and AI Policy
-
-- To facilitate clear and effective communication, all discussions, comments, documentation, and PRs in this project should be conducted in English, this ensures that all contributors can participate and collaborate effectively.
-- English and Chinese are both fine for issues and discussions.
-- Discussions, issues and PRs should include **human-written content**. **AI-assisted polish is accepted and welcomed**(many of us are non-native English speakers). What matters is not who typed the content but whether a human understands it.
-- A PR represents a long-term commitment — maintainers must review, integrate, and support your code indefinitely. What matters is not who wrote the code but whether a human understands it: either fully, or at the 70–90% level, and is able to explain major change to reviewers, even with AI assistance.
-- Fully AI-generated content and fully automated PRs are not permitted. We value human connection and communication over fully AI-driven interaction.
+- Customized for [Kan-Linux](https://github.com/kan-linux) and trying our best to follow LGPL-3.0.
 
 ## Acknowledgements
 
